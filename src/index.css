@@ -1,0 +1,65 @@
+:root {
+  font-family: sans-serif;
+  color-scheme: light; /* 다크모드 강제 해제 (흰 배경이 깔끔함) */
+}
+
+body {
+  margin: 0;
+  background-color: #f4f7f6; 
+  display: flex;
+  justify-content: center; 
+}
+
+/* App.jsx의 div를 카드 형태로 만들기 */
+div[style*="maxWidth"] {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  margin-top: 80px !important; /* 화면 상단에서 80px 띄움 */
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-top: 0;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #007bff;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* 토큰 출력 영역 */
+div > div > b + br + div, 
+div > div > b {
+  font-size: 14px;
+  color: #666;
+}
+
+/* 로그아웃 버튼 색상 구분 */
+button:last-child {
+  background-color: #6c757d;
+  margin-top: 10px;
+  width: 100%;
+}

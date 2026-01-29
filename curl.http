@@ -1,0 +1,9 @@
+### 회원가입
+POST http://localhost:9994/api/auth
+Content-Type: application/json
+
+{
+    "homepageId":"qwer",
+    "password":"1234",
+    "name":"Jin"
+}

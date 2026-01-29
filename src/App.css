@@ -1,0 +1,90 @@
+:root {
+  font-family: sans-serif;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f7f6;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh; 
+}
+
+.login-container {
+  width: 100%;
+  max-width: 600px; /* 원하시는 넓이 */
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  margin-top: 80px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 600px;
+  display: grid;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+}
+
+input:focus {
+  border-color: #007bff;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.token-area {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.token-text {
+  margin-bottom: 10px;
+  word-break: break-all; 
+}
+
+.token-text b {
+  color: #333;
+}
+
+.logout-btn {
+  background-color: #6c757d;
+  width: 100%;
+}
+
+.logout-btn:hover {
+  background-color: #5a6268;
+}
