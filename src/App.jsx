@@ -20,11 +20,18 @@ function App() {
       password: password
     };
 
+    const params = new URLSearchParams();
+    
     fetch("http://localhost:9994/api/auth/login", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload)
     })
+    // fetch("http://localhost:9994/api/auth/login", {
+    //   method: "POST",
+    //   headers: { "Content-Type": "application/json" },
+    //   body: JSON.stringify(payload)
+    // })
       .then(response => {
         if (!response.ok) throw new Error("에러");
         return response.json();
