@@ -15,17 +15,20 @@ function App() {
     const homepageId = homepageIdRef.current.value;
     const password = passwordRef.current.value;
 
-    const payload = {
-      homepageId: homepageId,
-      password: password
-    };
+    // const payload = {
+    //   homepageId: homepageId,
+    //   password: password
+    // };
 
     const params = new URLSearchParams();
+    params.append("homepageId", homepageId);
+    params.append("password", password);
     
     fetch("http://localhost:9994/api/auth/login", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload)
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      credentials: "include",
+      body: params
     })
     // fetch("http://localhost:9994/api/auth/login", {
     //   method: "POST",
